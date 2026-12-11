@@ -45,6 +45,7 @@ With regards to Django Software Foundation responsibilities and resources, the m
 - CoC Liaison: Dan Ryan (discord: dryan77)
 - Other members:
   - Natalia Bidart (nessita)
+  - Jonathan Biemond (villager)
 
 
 ## Future membership
