@@ -2,18 +2,15 @@
 
 ## Scope of responsibilities
 
-The API working group works on deciding what API features should or should not be added in django,
-as well as working on resources and documentation regarding developing APIs.
-
 What powers are you asking the board to delegate to you?
 
-- making decisions on what features should be added to django and what features shouldn't.
-- working on documentations regarding APIs.
-
-Which actions will the WG take back to the Board for votes?
-
-- if something would make a big backwards incompatibe change
-
+- making decisions regarding API related features, such as:
+  - authentication. 
+  - data modeling (like django Form), validation and serialization (like stdlib json) for APIs.
+  - API specific views.
+  - documentation tools (like openAPI).
+- working on official django tutorials and documentition regarding APIs.
+  
 ## Membership
 
 - Chair: TBD (it'd be me if no one else wants it)
@@ -53,4 +50,4 @@ No budget is required at this time.
 
 ## Reporting
 
-TBD  (I'm thinking every two month?)
+monthly report via a post in the forum (and maybe other communication channels)
