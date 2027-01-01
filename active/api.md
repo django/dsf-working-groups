@@ -46,9 +46,10 @@ No budget is required at this time.
 ## Comms
 
 - Private channel on [Django Discord server](https://chat.djangoproject.com/)
-- mailing list
-
-monthly in Meet.
+- Mailing list
+- GitHub team
+- Forum team
+- Monthly video call
 
 ## Reporting
 
